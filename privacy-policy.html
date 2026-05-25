@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - SnapStock</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            color: white;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .back-button {
+            display: inline-block;
+            padding: 12px 24px;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .back-button:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .content {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .effective-date {
+            background: linear-gradient(135deg, #11998e, #38ef7d);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .section:last-child {
+            border-bottom: none;
+        }
+
+        .section h2 {
+            color: #11998e;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-number {
+            background: #11998e;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+
+        .section p {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .highlight-box {
+            background: #e8f5e8;
+            border-left: 4px solid #4caf50;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        .highlight-box h3 {
+            color: #2d5a2d;
+            margin-bottom: 10px;
+        }
+
+        .privacy-points {
+            list-style: none;
+            margin: 20px 0;
+            padding: 0;
+        }
+
+        .privacy-points li {
+            padding: 10px 0;
+            padding-left: 30px;
+            position: relative;
+            font-size: 1.1em;
+        }
+
+        .privacy-points li::before {
+            content: "🔒";
+            position: absolute;
+            left: 0;
+            top: 10px;
+        }
+
+        .contact-info {
+            background: linear-gradient(135deg, #11998e, #38ef7d);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .contact-info h3 {
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+            transition: border-color 0.3s ease;
+        }
+
+        .contact-info a:hover {
+            border-color: white;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: rgba(255, 255, 255, 0.8);
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .footer p {
+            margin-bottom: 10px;
+        }
+
+        .footer a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer a:hover {
+            color: white;
+        }
+
+        .icon {
+            font-size: 1.2em;
+            margin-right: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.2em;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            .section h2 {
+                font-size: 1.5em;
+            }
+
+            .section-number {
+                width: 25px;
+                height: 25px;
+                font-size: 0.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a href="index.html" class="back-button">← Back to Home</a>
+            <h1>Privacy Policy</h1>
+            <p>Your privacy is our priority</p>
+        </div>
+
+        <div class="content">
+            <div class="effective-date">
+                <span class="icon">📅</span>
+                Effective Date: April 20, 2026 | Last Updated: April 20, 2026
+            </div>
+
+            <p style="font-size: 1.2em; text-align: center; margin-bottom: 30px; color: #666;">
+                SnapStock ("we", "our", or "us") values your privacy. This Privacy Policy explains how your data is handled when you use our mobile application, SnapStock.
+            </p>
+
+            <div class="section">
+                <h2>
+                    <span class="section-number">1</span>
+                    Data Collection
+                </h2>
+                <div class="highlight-box">
+                    <h3>🛡️ We do not collect any personal data.</h3>
+                    <p>SnapStock stores all your inventory data entirely on your device. All your items, stock records, photos, and any other information you create are stored locally on your device only.</p>
+                </div>
+                <p>We do not:</p>
+                <ul class="privacy-points">
+                    <li>Collect, track, or store personal information on our servers</li>
+                    <li>Use analytics services or behavioral tracking</li>
+                    <li>Show personalized or third-party ads</li>
+                    <li>Upload your inventory data or item photos to any cloud service</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>
+                    <span class="section-number">2</span>
+                    Inventory Data Processing
+                </h2>
+                <p>SnapStock processes all your inventory information — including item details, quantities, photos, and stock levels — entirely on your device. No data is sent to external servers or third-party services.</p>
+                <p>We do not send your inventory records or item images to any external services.</p>
+            </div>
+
+            <div class="section">
+                <h2>
+                    <span class="section-number">3</span>
+                    Data Storage
+                </h2>
+                <p>All data stays on your device. You have full control over your inventory records and item photos. If you delete the app, all saved data will also be permanently deleted unless you backed it up using your own device's backup feature (e.g. iCloud or iTunes).</p>
+            </div>
+
+            <div class="section">
+                <h2>
+                    <span class="section-number">4</span>
+                    No Third-Party Sharing
+                </h2>
+                <p>We do not share any information with third parties because we do not collect any. Your inventory data and item information belong to you alone.</p>
+            </div>
+
+            <div class="section">
+                <h2>
+                    <span class="section-number">5</span>
+                    No Account Required
+                </h2>
+                <p>You do not need to create an account or provide any personal details to use SnapStock. The app works entirely offline with no sign-in required.</p>
+            </div>
+
+            <div class="section">
+                <h2>
+                    <span class="section-number">6</span>
+                    App Permissions
+                </h2>
+                <p>SnapStock may request minimal permissions such as:</p>
+                <ul class="privacy-points">
+                    <li>Camera access: To capture item photos directly in the app.</li>
+                    <li>Photo library access: To import existing item images from your gallery.</li>
+                    <li>Local storage: To save your inventory records and item data locally.</li>
+                </ul>
+                <p>We only access the camera or photo library when you explicitly initiate a photo capture. We do not access your contacts, location, microphone, or any other sensitive data.</p>
+            </div>
+
+            <div class="section">
+                <h2>
+                    <span class="section-number">7</span>
+                    Changes to This Policy
+                </h2>
+                <p>We may update this policy if we add new features in the future. Any updates will be posted here with the updated effective date.</p>
+            </div>
+
+            <div class="section">
+                <h2>
+                    <span class="section-number">8</span>
+                    Contact Us
+                </h2>
+                <p>If you have any questions about this Privacy Policy or your data, feel free to contact us:</p>
+                <div class="contact-info">
+                    <h3>📧 Email:</h3>
+                    <p><a href="mailto:298030287@qq.com">298030287@qq.com</a></p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2025 SnapStock. All rights reserved.</p>
+            <p>Developed by <strong>JiaBao Dai</strong></p>
+            <p><a href="index.html">← Back to Home</a></p>
+        </div>
+    </div>
+</body>
+</html>
